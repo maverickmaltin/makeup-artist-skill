@@ -690,7 +690,7 @@ def cmd_page(a):
         cards.append('<figure><img src="%s" alt="%s"><figcaption>%s</figcaption></figure>'
                      % (html.escape(src), html.escape(labels[i]), cap))
     page = PAGE % {"title": html.escape(a.title or "Your looks"),
-                   "sub": html.escape(a.sub or date.today().strftime("%B %-d, %Y")),
+                   "sub": html.escape(a.sub or "%s %d, %d" % (date.today().strftime("%B"), date.today().day, date.today().year)),
                    "min": 260 if len(imgs) <= 3 else 200, "cards": "\n".join(cards)}
     os.makedirs(base, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:

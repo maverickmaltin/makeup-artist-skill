@@ -204,7 +204,7 @@ def cmd_verdict(a):
         if not any("shade" in c.lower() or "neck" in c.lower() for c in cant):
             cant.append("Whether the foundation shade matches: your neck isn't in the photo.")
 
-    out, md = [], ["# The honest mirror", "", date.today().strftime("%B %-d, %Y"), ""]
+    out, md = [], ["# The honest mirror", "", "%s %d, %d" % (date.today().strftime("%B"), date.today().day, date.today().year), ""]
     if not shown:
         out.append(row("HONEST MIRROR", "Nothing in this makeup is adding years. Honestly."))
         md.append("Nothing in this makeup is adding years.")

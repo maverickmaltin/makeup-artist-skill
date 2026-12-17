@@ -193,7 +193,7 @@ def cmd_check(a):
     pct = round(100 * saved / total_orig) if total_orig else 0
     look = str(d.get("look") or "").strip()
     head = "%s%d products · prices checked %s%s" % (
-        look + " · " if look else "", len(items) - len(have), when.strftime("%b %-d, %Y"),
+        look + " · " if look else "", len(items) - len(have), "%s %d, %d" % (when.strftime("%b"), when.day, when.year),
         " (%s)" % d["country"] if d.get("country") else "")
     out = [row("DUPES", head)] + rows
     if have:
@@ -208,7 +208,7 @@ def cmd_check(a):
 
     md = ["# Your dupes%s" % (": " + look if look else ""), "",
           "Prices checked %s%s. Prices change, so check the price at checkout." % (
-              when.strftime("%B %-d, %Y"), " (%s)" % d["country"] if d.get("country") else ""), "",
+              "%s %d, %d" % (when.strftime("%B"), when.day, when.year), " (%s)" % d["country"] if d.get("country") else ""), "",
           "**%s:** %s with the originals, %s with the dupes. You save %s (%d%%)." % (
               "The whole look" if look else "All of it", money(total_orig, cur, whole),
               money(total_dupe, cur, whole), money(saved, cur, whole), pct), "", "## Shopping list", ""]
