@@ -1,0 +1,280 @@
+{
+  "about": "The makeup habits that add years, what each looks like in a selfie, and what to swap it for. weight: how much it usually shows (3 most). Shades in {braces} are filled in from the person's undertone and skin depth.",
+  "culprits": [
+    {
+      "id": "heavy-base",
+      "name": "Foundation too heavy",
+      "area": "skin",
+      "weight": 3,
+      "look_for": "a visible layer of foundation: skin that looks flat and mask-like with no real skin showing through, product sitting in smile lines, around the nose or on dry patches",
+      "not_this": "real skin texture, pores and lines are not a makeup problem. Only judge the product sitting on top.",
+      "why": "Thick foundation sits in every line and makes it look deeper, and a layer that hides all the skin looks heavier and older than skin that shows through.",
+      "swap": "a skin tint or a thin layer of satin foundation, pressed in with a damp sponge, adding more only where you need it",
+      "buy": [
+        "skin tint or sheer satin foundation",
+        "makeup sponge"
+      ],
+      "fix": "make the foundation much thinner and more skin-like: a sheer satin layer with their real skin showing through",
+      "free": "use half as much, mixed with a drop of moisturizer, pressed in with a damp sponge"
+    },
+    {
+      "id": "wrong-shade",
+      "name": "Foundation the wrong shade",
+      "area": "skin",
+      "weight": 3,
+      "look_for": "the face a different colour from the neck or chest (orange, grey, ashy, pink or too pale), or a visible line at the jaw or hairline",
+      "not_this": "a warm lamp, a coloured light or a filter changes skin colour in photos. If the light is coloured or the neck isn't in the photo, it's a can't-tell.",
+      "why": "Foundation that doesn't match the neck looks like a mask: too grey or ashy looks tired, too orange looks dated.",
+      "swap": "a foundation matched on your jawline in daylight (between two shades, take the lighter one and warm it up with bronzer)",
+      "buy": [
+        "foundation matched to your jawline in daylight"
+      ],
+      "fix": "make the foundation match their neck and chest exactly, with no line at the jaw"
+    },
+    {
+      "id": "powder-lines",
+      "name": "Powder in the lines",
+      "area": "skin",
+      "weight": 3,
+      "look_for": "dry, white or grey powder sitting under the eyes, in smile lines or around the nose; a cakey or dusty texture; a white cast under the eyes in a flash photo",
+      "not_this": "a soft, even finish with no visible powder is fine.",
+      "why": "Powder clings to texture, so fine lines turn into visible creases.",
+      "swap": "powder only on the T-zone, pressed in with a puff. Under the eyes, none or the tiniest amount, then a hydrating mist to melt it in",
+      "buy": [
+        "finely milled pressed powder",
+        "powder puff",
+        "hydrating face mist"
+      ],
+      "fix": "remove the visible powder under the eyes and in the smile lines so the skin there looks soft, not dry",
+      "free": "use a quarter of the powder, only where you get shiny, and skip under the eyes"
+    },
+    {
+      "id": "creased-concealer",
+      "name": "Concealer creased or too light",
+      "area": "under-eyes",
+      "weight": 3,
+      "look_for": "a bright or ashy patch under the eyes much lighter than the skin, concealer gathered in the lines under the eyes, a thick visible layer, or a grey cast over dark circles",
+      "not_this": "a slightly brighter under-eye that blends in is fine. Under-eye lines on their own are skin, not makeup.",
+      "why": "A thick, light layer creases into lines and spotlights the under-eye instead of hiding it.",
+      "swap": "a thin, hydrating concealer no more than one shade lighter than your skin, only at the inner corner and the darkest spot, tapped in with a fingertip. If dark circles show through grey, a {corrector} corrector underneath",
+      "buy": [
+        "hydrating concealer, one shade lighter at most",
+        "{corrector} colour corrector"
+      ],
+      "fix": "make the under-eye concealer thin and close to their skin tone, with no creasing or bright patch",
+      "free": "use less, tap it in thin, and press a fingertip over any line that forms"
+    },
+    {
+      "id": "all-matte",
+      "name": "Everything matte",
+      "area": "skin",
+      "weight": 2,
+      "look_for": "no glow anywhere: flat, matte skin from forehead to chin and a matte lip, so the skin looks dry or papery",
+      "not_this": "a matte T-zone with some glow on the cheeks is fine. Oily-skinned people often need a matte base: then the fix is glow on the cheekbones only.",
+      "why": "Skin that catches a little light looks younger. A fully matte face looks flat and dry.",
+      "swap": "a satin or dewy base, a cream blush, and a soft {highlight} highlight on the tops of the cheekbones only",
+      "buy": [
+        "cream blush",
+        "{highlight} liquid or balm highlighter"
+      ],
+      "fix": "give the skin a soft, healthy satin glow on the high points of the face",
+      "free": "tap a little balm or moisturizer on the tops of your cheekbones"
+    },
+    {
+      "id": "harsh-brows",
+      "name": "Brows too dark or too blocky",
+      "area": "brows",
+      "weight": 2,
+      "look_for": "brows clearly darker than the hair, a solid filled block with hard edges, squared-off fronts, or a drawn-on look",
+      "not_this": "defined brows that look like hair, even bold ones, are fine.",
+      "why": "Brows filled in darker and harder-edged than your natural brows look drawn on, and drawn-on brows add years.",
+      "swap": "a pencil or powder one shade lighter than your hair (or your brow hairs, if your hair is dyed), hair-like strokes, softer fronts, brushed up with tinted gel",
+      "buy": [
+        "fine brow pencil one shade lighter than your hair",
+        "tinted brow gel"
+      ],
+      "fix": "soften the brows: a shade lighter, hair-like strokes and softer fronts, keeping the same shape",
+      "free": "brush them through with a clean spoolie to soften the colour and the edges"
+    },
+    {
+      "id": "thin-brows",
+      "name": "Brows too thin or sparse",
+      "area": "brows",
+      "weight": 2,
+      "look_for": "thin or over-plucked brows, gaps, very short tails, or brows that almost disappear",
+      "not_this": "naturally light brows that are full are fine.",
+      "why": "Thin, sparse brows add years. Filled in fuller and softer, they frame the eyes and lift everything.",
+      "swap": "a fine brow pencil to fill the gaps with hair-like strokes and extend the tail a little, then tinted gel",
+      "buy": [
+        "fine brow pencil",
+        "tinted brow gel"
+      ],
+      "fix": "make the brows a little fuller with natural hair-like strokes, keeping their shape"
+    },
+    {
+      "id": "lower-liner",
+      "name": "Dark liner under the eye",
+      "area": "eyes",
+      "weight": 2,
+      "look_for": "black or dark liner on the lower lash line or the waterline, an eye rimmed all the way round, or heavy mascara on the lower lashes",
+      "not_this": "a soft brown smudge on the outer third of the lower lashes is fine.",
+      "why": "A dark line under the eye drags it down, makes it look smaller, and darkens the circles beneath it.",
+      "swap": "liner on the top lash line only, or a soft brown smudged on the outer third of the lower lashes",
+      "buy": [],
+      "fix": "take the dark liner off the lower lash line and waterline, keeping it on the top lashes only",
+      "free": "take it off the lower lash line and keep it on top"
+    },
+    {
+      "id": "heavy-lid-liner",
+      "name": "Liner that closes the eye",
+      "area": "eyes",
+      "weight": 2,
+      "look_for": "thick liner covering much of the lid, a wing pointing down, liner smudged or printed into the crease, or liner disappearing into a hooded lid",
+      "not_this": "a thin, lifted line or a clean wing that follows the lower lash line upward is fine.",
+      "why": "A heavy line closes the eye and makes it look smaller and heavier.",
+      "swap": "a thin line tight to the top lashes, angled up toward the tail of the brow, in a waterproof formula if it prints onto your lid",
+      "buy": [
+        "waterproof eyeliner pencil or gel"
+      ],
+      "fix": "make the top liner thin and tight to the lashes, lifted at the outer corner",
+      "free": "draw a thinner line with the same liner, tight to the lashes, lifted at the end"
+    },
+    {
+      "id": "dark-lid",
+      "name": "Dark shadow over the whole lid",
+      "area": "eyes",
+      "weight": 2,
+      "look_for": "a dark eyeshadow covering the whole lid up to the brow, dark shadow sinking deep-set eyes, or a harsh edge that isn't blended",
+      "not_this": "a dark smoky eye that's blended soft and lifted is a choice, not a mistake: only flag it if it sinks or drags the eye.",
+      "why": "Dark colour over the whole lid sinks the eye and adds shadow, and shadow reads as tired.",
+      "swap": "a soft {neutrals} shade in the crease, a lighter satin on the lid, and the deeper shade only on the outer corner, blended until there's no edge",
+      "buy": [
+        "neutral eyeshadow palette with a light satin lid shade"
+      ],
+      "fix": "make the eyeshadow lighter on the lid, with the deeper shade only softly in the crease and outer corner, well blended",
+      "free": "keep the dark shade on the outer corner only, and blend the edge with a clean brush"
+    },
+    {
+      "id": "chunky-shimmer",
+      "name": "Frosty or glittery eyeshadow",
+      "area": "eyes",
+      "weight": 2,
+      "look_for": "frosty or glittery eyeshadow over the whole lid, showing crepey lid texture, or shimmer under the eyes",
+      "not_this": "a fine, satin sheen in the centre of the lid is fine.",
+      "why": "Big shimmer particles sit on texture and spotlight it.",
+      "swap": "a matte or satin shadow on the lid, with a fine shimmer only in the centre",
+      "buy": [
+        "matte or satin eyeshadow palette"
+      ],
+      "fix": "make the eyeshadow satin, with a fine shimmer only in the centre of the lid",
+      "free": "press the shimmer only on the centre of the lid, and none under the eyes"
+    },
+    {
+      "id": "clumpy-lashes",
+      "name": "Clumpy or spidery mascara",
+      "area": "eyes",
+      "weight": 1,
+      "look_for": "clumps, spider-leg lashes, heavy lower lashes, or mascara flakes under the eye",
+      "not_this": "full, separated lashes are fine.",
+      "why": "Clumps look heavy, and mascara on the lower lashes drags the eye down and smudges into lines.",
+      "swap": "a lengthening mascara wiggled in at the roots and combed through, on the top lashes (the lightest touch on the bottom, or none)",
+      "buy": [
+        "lengthening mascara"
+      ],
+      "fix": "make the mascara clean and separated, mostly on the top lashes",
+      "free": "comb through while it's wet, and skip the bottom lashes"
+    },
+    {
+      "id": "low-blush",
+      "name": "Blush too low, too dark, or missing",
+      "area": "cheeks",
+      "weight": 2,
+      "look_for": "blush in the hollows or below the cheekbone, near the nose or jaw, a very dark or muddy blush, or no colour on the face at all",
+      "not_this": "blush on the tops of the cheeks blended up is right.",
+      "why": "Colour placed low drags the face down, and no colour makes it look tired.",
+      "swap": "a {blush} cream blush high on the cheekbones, blended up toward the temples",
+      "buy": [
+        "{blush} cream blush"
+      ],
+      "fix": "put the blush higher, on the tops of the cheekbones and blended up toward the temples, in a soft {blush}",
+      "free": "put the blush you have higher: the tops of the cheekbones, blended up toward your temples"
+    },
+    {
+      "id": "harsh-contour",
+      "name": "Contour too dark or too low",
+      "area": "cheeks",
+      "weight": 2,
+      "look_for": "grey, muddy or stripy contour under the cheekbones, a hollowed look, contour near the mouth, or a dark stripe along the jaw",
+      "not_this": "soft warmth that you can't see the edges of is fine.",
+      "why": "Dark contour adds shadows, and shadows read as hollowness and age.",
+      "swap": "a soft {bronzer} bronzer placed high (the temples and the top of the cheek hollow), blended until it has no edge",
+      "buy": [
+        "{bronzer} bronzer"
+      ],
+      "fix": "soften the contour into a light, warm, well-blended bronzer placed higher on the face",
+      "free": "use half as much, higher up, and blend with a clean brush until no edge shows"
+    },
+    {
+      "id": "glitter-highlight",
+      "name": "Chunky or glittery highlighter",
+      "area": "cheeks",
+      "weight": 2,
+      "look_for": "chunky or glittery highlighter that catches pores or texture on the cheeks, or highlighter under the eyes, on the forehead or all over the face",
+      "not_this": "a fine, satin glow on the tops of the cheekbones is fine.",
+      "why": "Big glitter particles sit on texture and spotlight it.",
+      "swap": "a fine liquid or balm highlighter, only on the tops of the cheekbones",
+      "buy": [
+        "fine liquid or balm highlighter"
+      ],
+      "fix": "make the highlight a fine, subtle satin glow, only on the tops of the cheekbones",
+      "free": "tap the glitter off with a clean sponge, and keep the highlight to the tops of the cheekbones"
+    },
+    {
+      "id": "dark-matte-lip",
+      "name": "A dark or dry matte lip",
+      "area": "lips",
+      "weight": 2,
+      "look_for": "a very dark or brown matte lipstick that thins the lips, dry or cracked texture, or lipstick bleeding into the lines around the mouth",
+      "not_this": "a dark lip that's moisturised and sits cleanly is a choice. Flag it only if it thins the lips or shows texture.",
+      "why": "A dark, dry formula makes lips look thinner and shows every line.",
+      "swap": "a {nude} or rosy satin lipstick or tinted balm, a liner that matches your lips blended in, and a touch of gloss in the centre",
+      "buy": [
+        "{nude} satin lipstick",
+        "lip liner matching your natural lips",
+        "clear gloss"
+      ],
+      "fix": "change the lip to a softer {nude} satin with a touch of shine in the centre and a blended liner",
+      "free": "put a balm on first, blot the colour down to a stain, and add gloss in the centre"
+    },
+    {
+      "id": "ring-liner",
+      "name": "Lip liner darker than the lipstick",
+      "area": "lips",
+      "weight": 1,
+      "look_for": "a visible outline around the lips that's darker than the lipstick and not blended in",
+      "not_this": "a brown-lined 90s lip that's blended on purpose is a choice: flag it only if the ring is harsh.",
+      "why": "A hard ring outlines the lips and makes them look smaller.",
+      "swap": "a liner close to your natural lip colour, blended into the lipstick",
+      "buy": [
+        "lip liner matching your natural lips"
+      ],
+      "fix": "blend the lip liner so there's no visible ring, close to the lipstick colour",
+      "free": "blend the liner inward with a fingertip, then put the lipstick over it"
+    },
+    {
+      "id": "pale-lip",
+      "name": "A lip paler than your skin",
+      "area": "lips",
+      "weight": 1,
+      "look_for": "a beige, grey or concealer-pale nude that makes the lips almost disappear",
+      "not_this": "a nude close to their natural lip colour is fine.",
+      "why": "A lip paler than your natural lip colour washes everything out and looks tired.",
+      "swap": "a nude one or two shades deeper than your natural lips: a {nude}",
+      "buy": [
+        "{nude} lipstick"
+      ],
+      "fix": "change the lip to a {nude} a little deeper than their natural lip colour",
+      "free": "tap a little blush or a tinted balm over the nude"
+    }
+  ]
+}

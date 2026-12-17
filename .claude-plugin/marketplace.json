@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "makeup-artist-skill",
+  "description": "The Makeup Artist skill: five free Claude skills that show you any look on your own face before you buy a single product",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "makeup-artist",
+      "description": "Five Claude skills for makeup: try any look on your face, copy a celebrity look onto you, a step-by-step tutorial, the cheapest real dupe for every product, and an honest mirror for what's adding years.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/makeup-artist-skill"
+    }
+  ]
+}

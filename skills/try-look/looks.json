@@ -1,0 +1,1304 @@
+{
+  "about": "The makeup looks, shades and adaptations the makeup artist skills use. Shades in {braces} are filled in from the person's undertone and depth. Add your own looks in the same shape.",
+  "looks": {
+    "natural": {
+      "name": "No-makeup makeup",
+      "aka": [
+        "natural",
+        "no makeup",
+        "barely there",
+        "minimal",
+        "everyday natural"
+      ],
+      "level": 1,
+      "minutes": 9,
+      "signature": [
+        "base",
+        "cheeks"
+      ],
+      "about": "You, on a good day: even skin, a little colour, nothing that looks like makeup.",
+      "image": "very natural no-makeup makeup: sheer, even skin where the real skin texture still shows, a little concealer only where needed, a soft {blush} cream blush, brushed-up natural brows, one coat of brown mascara and a {nude} tinted lip balm",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer, and SPF in the day",
+          "A thin layer all over. Wait a minute so the next step doesn't slide.",
+          1
+        ],
+        [
+          "base",
+          "Skin tint or tinted moisturizer",
+          "A pea-sized amount warmed between your fingers, pressed in from the centre of the face out. Skip anywhere that doesn't need it.",
+          2
+        ],
+        [
+          "conceal",
+          "Concealer one shade lighter than your skin",
+          "Only on redness and the inner corner of the eyes. Tap in with a fingertip.",
+          2
+        ],
+        [
+          "cheeks",
+          "{blush} cream blush",
+          "Dab on the tops of your cheeks, blend up toward your temples. Start small.",
+          1
+        ],
+        [
+          "brows",
+          "Clear or tinted brow gel",
+          "Brush the hairs up and out.",
+          1
+        ],
+        [
+          "lashes",
+          "Brown mascara",
+          "One coat, top lashes only, wiggling from the roots.",
+          1
+        ],
+        [
+          "lips",
+          "{nude} tinted lip balm",
+          "Straight from the tube.",
+          1
+        ]
+      ]
+    },
+    "clean-girl": {
+      "name": "Clean girl",
+      "aka": [
+        "clean girl",
+        "clean",
+        "glowy",
+        "fresh",
+        "dewy natural"
+      ],
+      "level": 1,
+      "minutes": 11,
+      "signature": [
+        "base",
+        "brows",
+        "cheeks",
+        "lips"
+      ],
+      "about": "Fresh, glowy and polished: skin that looks healthy, laminated brows, a glossy lip.",
+      "image": "clean girl makeup: dewy, glowing, fresh skin with real texture, light coverage, a {blush} cream blush high on the cheeks, a subtle liquid highlight on the cheekbones, glossy brushed-up laminated brows, curled lashes with a little mascara and a glossy {nude} lip oil",
+      "steps": [
+        [
+          "prep",
+          "Hydrating moisturizer, SPF in the day",
+          "Massage in. Glow starts with hydrated skin.",
+          1
+        ],
+        [
+          "base",
+          "Skin tint or a sheer dewy foundation",
+          "Thin layer with fingers or a damp sponge, only where you need it.",
+          2
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Spot conceal, tap in.",
+          1
+        ],
+        [
+          "cheeks",
+          "{blush} cream blush",
+          "Tops of the cheeks, blended up.",
+          1
+        ],
+        [
+          "highlight",
+          "{highlight} liquid or balm highlighter",
+          "A tiny amount on the cheekbones and the bridge of the nose.",
+          1
+        ],
+        [
+          "brows",
+          "Clear brow gel (or soap brow)",
+          "Brush every hair straight up, then press the tops flat.",
+          2
+        ],
+        [
+          "lashes",
+          "Lash curler and mascara",
+          "Curl, then one coat.",
+          2
+        ],
+        [
+          "lips",
+          "{nude} lip oil or gloss",
+          "Over a liner that matches your lips if you want them fuller.",
+          1
+        ]
+      ]
+    },
+    "five-minute": {
+      "name": "5-minute everyday",
+      "aka": [
+        "5 minute",
+        "five minute",
+        "quick",
+        "office",
+        "work",
+        "school run"
+      ],
+      "level": 1,
+      "minutes": 5,
+      "signature": [
+        "base",
+        "cheeks",
+        "lashes"
+      ],
+      "about": "The fastest version that still looks put together.",
+      "image": "quick everyday makeup: light coverage on the skin, concealer under the eyes, a {blush} cream blush on the cheeks, groomed brows, mascara on the top lashes and the same {blush} colour tapped on the lips",
+      "steps": [
+        [
+          "base",
+          "Tinted moisturizer with SPF",
+          "All over, fingers.",
+          1
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes and on any redness. Tap in.",
+          1
+        ],
+        [
+          "cheeks",
+          "{blush} cream blush (it doubles as a lip colour)",
+          "Cheeks first, then tap what's left on your lips.",
+          1
+        ],
+        [
+          "brows",
+          "Tinted brow gel",
+          "Brush up and out.",
+          1
+        ],
+        [
+          "lashes",
+          "Mascara",
+          "One coat, top lashes.",
+          1
+        ]
+      ]
+    },
+    "glass-skin": {
+      "name": "Glass skin",
+      "aka": [
+        "glass skin",
+        "k-beauty",
+        "korean",
+        "dewy",
+        "glazed",
+        "glazed donut"
+      ],
+      "level": 2,
+      "minutes": 14,
+      "signature": [
+        "prep",
+        "base",
+        "highlight"
+      ],
+      "about": "Skin that looks lit from within, with a soft gradient lip.",
+      "image": "glass skin makeup: very luminous, dewy, glowing skin with its real texture still showing, sheer coverage, a soft {blush} cream blush, glowing highlight balm on the cheekbones, nose and cupid's bow, straight natural brows, softly curled lashes and a {blush} gradient lip tint stronger in the centre of the lips",
+      "steps": [
+        [
+          "prep",
+          "Hydrating serum and moisturizer",
+          "Layer thin, let each sink in. This is most of the look.",
+          3
+        ],
+        [
+          "prime",
+          "Glow primer",
+          "Thin layer on the cheeks.",
+          1
+        ],
+        [
+          "base",
+          "Sheer dewy foundation or cushion",
+          "Pat in thin with a puff or sponge.",
+          2
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Only where needed. Keep it thin so the glow shows.",
+          1
+        ],
+        [
+          "cheeks",
+          "{blush} cream blush",
+          "High on the cheeks, sheer.",
+          1
+        ],
+        [
+          "highlight",
+          "{highlight} highlight balm",
+          "Cheekbones, the bridge of the nose, cupid's bow.",
+          1
+        ],
+        [
+          "brows",
+          "Brow pencil and gel",
+          "Soft, straight, hair-like strokes.",
+          2
+        ],
+        [
+          "lashes",
+          "Lash curler and clear or brown mascara",
+          "Curl, one light coat.",
+          2
+        ],
+        [
+          "lips",
+          "{blush} lip tint",
+          "Dab in the centre of the lips and blend out with a finger.",
+          1
+        ]
+      ]
+    },
+    "monochrome": {
+      "name": "Monochrome",
+      "aka": [
+        "monochrome",
+        "one colour",
+        "one shade",
+        "matching"
+      ],
+      "level": 2,
+      "minutes": 11,
+      "signature": [
+        "shadow",
+        "cheeks",
+        "lips"
+      ],
+      "about": "One soft shade on the eyes, cheeks and lips: effortless and pulled together.",
+      "image": "monochrome makeup: light, even skin, the same {blush} shade blended on the eyelids, the cheeks and the lips, a soft matte finish, groomed brows and mascara",
+      "steps": [
+        [
+          "base",
+          "Skin tint or light foundation",
+          "Thin layer.",
+          2
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes and on redness.",
+          1
+        ],
+        [
+          "shadow",
+          "{blush} cream blush or cream shadow",
+          "Tap across the lids with a finger and blend up to the crease.",
+          2
+        ],
+        [
+          "cheeks",
+          "The same {blush} cream blush",
+          "Tops of the cheeks, blended up to the eyes so it connects.",
+          1
+        ],
+        [
+          "lips",
+          "The same {blush} shade, or a matching lipstick",
+          "Tap on and blur the edges.",
+          1
+        ],
+        [
+          "brows",
+          "Brow gel",
+          "Brush up.",
+          1
+        ],
+        [
+          "lashes",
+          "Mascara",
+          "Two coats, top lashes.",
+          2
+        ],
+        [
+          "set",
+          "Setting spray",
+          "Mist, so the cream products stay.",
+          1
+        ]
+      ]
+    },
+    "soft-glam": {
+      "name": "Soft glam",
+      "aka": [
+        "soft glam",
+        "everyday glam",
+        "going out",
+        "dinner",
+        "date night",
+        "date"
+      ],
+      "level": 3,
+      "minutes": 28,
+      "signature": [
+        "base",
+        "shadow",
+        "lashes"
+      ],
+      "about": "Polished and pretty, made for photos and dinner: glam, but still you.",
+      "image": "soft glam makeup: even, natural-looking satin skin with medium coverage, a soft {bronzer} bronzer, {blush} blush high on the cheeks, a soft glowing {highlight} highlight, {neutrals} eyeshadow blended in the crease with a soft shimmer on the lid, a thin brown winged liner, wispy lashes, groomed fuller brows and a satin {nude} lip with matching liner",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer and a primer for your skin type",
+          "Thin layers. Let it set for a minute.",
+          2
+        ],
+        [
+          "base",
+          "Satin medium-coverage foundation",
+          "Thin layer with a damp sponge or a brush, built up only where you need it.",
+          4
+        ],
+        [
+          "conceal",
+          "Concealer one shade lighter",
+          "Under the eyes in a small triangle, and on spots. Blend the edges.",
+          2
+        ],
+        [
+          "set",
+          "Translucent powder",
+          "Press a little under the eyes and on the T-zone only.",
+          1
+        ],
+        [
+          "bronze",
+          "{bronzer} bronzer",
+          "Temples, under the cheekbones and the jawline, in a soft 3 shape. Blend hard.",
+          2
+        ],
+        [
+          "cheeks",
+          "{blush} blush",
+          "Tops of the cheeks, blended up toward the temples.",
+          1
+        ],
+        [
+          "highlight",
+          "{highlight} highlighter",
+          "The tops of the cheekbones only.",
+          1
+        ],
+        [
+          "brows",
+          "Brow pencil and tinted gel",
+          "Fill gaps with hair strokes, brush through, set.",
+          3
+        ],
+        [
+          "shadow",
+          "{neutrals} eyeshadow, matte and shimmer",
+          "Matte in the crease with a fluffy brush, windshield-wiper motion. Shimmer pressed on the centre of the lid with a finger.",
+          4
+        ],
+        [
+          "liner",
+          "Brown pencil or gel liner",
+          "Thin line along the top lashes, flicked up a little at the end.",
+          2
+        ],
+        [
+          "lashes",
+          "Mascara, plus wispy strip or cluster lashes if you like",
+          "Curl, two coats. Lashes: cut to fit, glue tacky, press onto your lash line.",
+          3
+        ],
+        [
+          "lips",
+          "{nude} lip liner and satin lipstick",
+          "Line just on your lip line, fill in, then lipstick on top.",
+          2
+        ],
+        [
+          "finish",
+          "Setting spray",
+          "Mist from arm's length.",
+          1
+        ]
+      ]
+    },
+    "latte": {
+      "name": "Latte makeup",
+      "aka": [
+        "latte",
+        "bronzed",
+        "warm",
+        "brown",
+        "bronze",
+        "sun-kissed",
+        "sunkissed"
+      ],
+      "level": 3,
+      "minutes": 19,
+      "signature": [
+        "bronze",
+        "shadow",
+        "lips"
+      ],
+      "about": "Warm, bronzed and cosy: browns everywhere, glossy lips.",
+      "image": "latte makeup: warm, bronzed, glowing skin, {bronzer} bronzer swept on the cheeks and temples and across the nose, warm brown smoky eyeshadow with a smudged brown liner, brown mascara, soft brown brows and a {nude} lip lined in a slightly deeper brown with clear gloss",
+      "steps": [
+        [
+          "base",
+          "Satin or dewy light-to-medium foundation",
+          "Thin layer.",
+          3
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes and on spots.",
+          1
+        ],
+        [
+          "bronze",
+          "{bronzer} bronzer (cream, then powder)",
+          "Generous on the cheeks, temples, across the nose and on the lids. This is the look.",
+          3
+        ],
+        [
+          "shadow",
+          "Warm brown matte eyeshadow",
+          "Blend over the lid and into the crease, then smudge along the lower lash line.",
+          3
+        ],
+        [
+          "liner",
+          "Brown kohl pencil",
+          "Smudge along the top lashes, soft, no sharp wing.",
+          2
+        ],
+        [
+          "lashes",
+          "Brown or black mascara",
+          "Two coats.",
+          2
+        ],
+        [
+          "brows",
+          "Brow gel",
+          "Brush up.",
+          1
+        ],
+        [
+          "lips",
+          "Brown lip liner, {nude} lipstick and clear gloss",
+          "Line slightly deeper than the lipstick, fill the middle lighter, gloss on top.",
+          3
+        ],
+        [
+          "finish",
+          "Setting spray",
+          "Mist.",
+          1
+        ]
+      ]
+    },
+    "90s": {
+      "name": "90s supermodel",
+      "aka": [
+        "90s",
+        "nineties",
+        "supermodel",
+        "brown lip"
+      ],
+      "level": 3,
+      "minutes": 25,
+      "signature": [
+        "base",
+        "shadow",
+        "lips"
+      ],
+      "about": "Matte, bronzed, defined: the brown-lined lip and the smoky brown eye.",
+      "image": "1990s supermodel makeup: soft matte bronzed skin, defined brows, a smoky brown matte eyeshadow, black mascara, a sculpted {bronzer} cheek and a {nude} lip lined with a deeper brown lip liner, soft matte finish",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer and a smoothing primer",
+          "Thin layer.",
+          1
+        ],
+        [
+          "base",
+          "Satin-matte foundation",
+          "Medium coverage, thin layers.",
+          4
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes and spots.",
+          2
+        ],
+        [
+          "set",
+          "Powder",
+          "Set the whole face lightly for the soft-matte 90s finish.",
+          2
+        ],
+        [
+          "bronze",
+          "{bronzer} matte bronzer",
+          "Under the cheekbones and around the face.",
+          2
+        ],
+        [
+          "shadow",
+          "Matte brown eyeshadow",
+          "Smoked over the lid and the outer corner, blended soft.",
+          4
+        ],
+        [
+          "liner",
+          "Brown or black pencil",
+          "Tightline the top lash line.",
+          2
+        ],
+        [
+          "lashes",
+          "Black mascara",
+          "Two coats.",
+          2
+        ],
+        [
+          "brows",
+          "Brow pencil and gel",
+          "Defined, full, brushed up.",
+          3
+        ],
+        [
+          "lips",
+          "Deeper brown lip liner and a {nude} lipstick",
+          "Line all the way round, blend the liner in a little, lipstick in the middle.",
+          3
+        ]
+      ]
+    },
+    "red-lip": {
+      "name": "Classic red lip",
+      "aka": [
+        "red lip",
+        "red lipstick",
+        "old hollywood",
+        "classic",
+        "hollywood",
+        "winged liner and red lip"
+      ],
+      "level": 3,
+      "minutes": 22,
+      "signature": [
+        "base",
+        "liner",
+        "lips"
+      ],
+      "about": "Even skin, a clean winged liner and a red lip: timeless.",
+      "image": "classic red lip makeup: even, satin skin, a little soft blush, neutral eyelids, a clean black winged liner, full lashes, groomed brows and a crisp {red} lipstick with a precise lip line",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer and primer",
+          "Thin layer.",
+          1
+        ],
+        [
+          "base",
+          "Satin foundation",
+          "Even it all out: a red lip shows any redness on the skin.",
+          4
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes, around the nose, any redness.",
+          2
+        ],
+        [
+          "set",
+          "Powder",
+          "Lightly on the T-zone.",
+          1
+        ],
+        [
+          "cheeks",
+          "A soft neutral blush",
+          "Just a touch: the lip is the star.",
+          1
+        ],
+        [
+          "shadow",
+          "A matte shadow close to your skin tone",
+          "Over the lid, to even it out.",
+          1
+        ],
+        [
+          "liner",
+          "Black liquid or gel liner",
+          "A thin line along the lashes, then a short wing following the angle of your lower lash line up toward the tail of the brow.",
+          4
+        ],
+        [
+          "lashes",
+          "Black mascara",
+          "Curl, two coats.",
+          2
+        ],
+        [
+          "brows",
+          "Brow pencil and gel",
+          "Defined, clean edges.",
+          2
+        ],
+        [
+          "lips",
+          "{red} lip liner and lipstick",
+          "Line precisely, fill with liner, lipstick on top, blot, second coat. Clean the edge with concealer on a small brush.",
+          4
+        ]
+      ]
+    },
+    "smoky": {
+      "name": "Smoky eye",
+      "aka": [
+        "smoky",
+        "smokey",
+        "smoky eye",
+        "smokey eye",
+        "night out",
+        "evening"
+      ],
+      "level": 4,
+      "minutes": 29,
+      "signature": [
+        "shadow",
+        "liner",
+        "lashes"
+      ],
+      "about": "A blended, smouldering eye with a quiet nude lip.",
+      "image": "smoky eye makeup: a blended dark {neutrals} to charcoal smoky eyeshadow fading softly up to the crease, smudged dark liner on the top and bottom lash lines, full black lashes, even satin skin, a soft {bronzer} contour, a little {blush} blush and a soft {nude} lip",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer and face primer, then eyelid primer",
+          "The eyelid primer stops the shadow creasing.",
+          2
+        ],
+        [
+          "shadow",
+          "Transition shade, then a dark brown or charcoal shadow",
+          "Transition in the crease first. Then the dark shade pressed on the lid and blended up in small circles until there's no edge. Do the eyes before the face, so fallout wipes away.",
+          8
+        ],
+        [
+          "liner",
+          "Dark kohl pencil",
+          "Along the top and lower lash lines and the waterline, then smudge with a small brush.",
+          3
+        ],
+        [
+          "lashes",
+          "Black mascara, strip lashes optional",
+          "Curl, two coats, top and bottom.",
+          3
+        ],
+        [
+          "base",
+          "Satin foundation",
+          "Now the face. Clean any fallout first.",
+          4
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes, keep it light so the dark eye doesn't look heavy.",
+          2
+        ],
+        [
+          "bronze",
+          "{bronzer} bronzer",
+          "Soft, under the cheekbones.",
+          2
+        ],
+        [
+          "cheeks",
+          "{blush} blush",
+          "Light.",
+          1
+        ],
+        [
+          "brows",
+          "Brow pencil and gel",
+          "Defined.",
+          2
+        ],
+        [
+          "lips",
+          "{nude} lipstick or balm",
+          "Soft. Let the eyes talk.",
+          1
+        ],
+        [
+          "finish",
+          "Setting spray",
+          "Mist.",
+          1
+        ]
+      ]
+    },
+    "siren": {
+      "name": "Siren eyes",
+      "aka": [
+        "siren",
+        "siren eyes",
+        "fox eye",
+        "foxy",
+        "cat eye",
+        "snatched"
+      ],
+      "level": 4,
+      "minutes": 26,
+      "signature": [
+        "shadow",
+        "liner"
+      ],
+      "about": "Long, lifted, sultry eyes: liner that pulls the eye out and up.",
+      "image": "siren eyes makeup: elongated, lifted eyes with dark brown liner extended straight out from the outer corner and an inner corner line angled down and out, a soft smoked lower lash line, a deeper {neutrals} shade on the outer lid, defined lashes, satin skin, soft {bronzer} contour and a {nude} lip",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer, then eyelid primer",
+          "The eyelid primer keeps the liner and shadow in place.",
+          2
+        ],
+        [
+          "shadow",
+          "A deeper {neutrals} matte shadow",
+          "Outer third of the lid and out toward the temple, blended.",
+          4
+        ],
+        [
+          "liner",
+          "Dark brown gel or pencil, then liquid",
+          "Draw the outer line straight out from the lower lash line toward the end of the brow. Extend the inner corner line down and slightly out. Connect along the top lashes, thin.",
+          6
+        ],
+        [
+          "lashes",
+          "Mascara on the outer lashes, or half lashes on the outer third",
+          "Pull the outer lashes out to lengthen.",
+          3
+        ],
+        [
+          "base",
+          "Satin foundation",
+          "Thin layer.",
+          3
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the outer corners in a line, to sharpen the liner.",
+          2
+        ],
+        [
+          "bronze",
+          "{bronzer} bronzer",
+          "High, lifting toward the temples.",
+          2
+        ],
+        [
+          "brows",
+          "Brow pencil and gel",
+          "Brush the tails up and out.",
+          2
+        ],
+        [
+          "lips",
+          "{nude} lip liner and lipstick",
+          "Soft and satin.",
+          2
+        ]
+      ]
+    },
+    "graphic": {
+      "name": "Graphic liner",
+      "aka": [
+        "graphic",
+        "graphic liner",
+        "editorial",
+        "floating liner",
+        "artsy",
+        "bold liner"
+      ],
+      "level": 4,
+      "minutes": 19,
+      "signature": [
+        "liner"
+      ],
+      "about": "Clean skin and one bold, sharp liner shape: editorial and fun.",
+      "image": "graphic liner makeup: fresh, even skin, minimal everything else, and a bold sharp black graphic eyeliner shape with a floating line above the crease connecting to a winged flick, groomed brows and a {nude} balm lip",
+      "steps": [
+        [
+          "base",
+          "Skin tint or light foundation",
+          "Keep the skin fresh so the liner is the point.",
+          3
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Clean, even base on the lids too, so the line looks sharp.",
+          2
+        ],
+        [
+          "liner",
+          "Black liquid liner with a fine tip",
+          "Mark the wing angle with small dots first. Draw the wing, then the floating line above the crease with your eyes open, so it sits where you can see it. Fix mistakes with concealer on a flat brush.",
+          10
+        ],
+        [
+          "lashes",
+          "Mascara",
+          "One coat.",
+          1
+        ],
+        [
+          "brows",
+          "Brow gel",
+          "Brush up.",
+          1
+        ],
+        [
+          "lips",
+          "{nude} lip balm",
+          "Simple.",
+          1
+        ],
+        [
+          "finish",
+          "Setting spray",
+          "Mist.",
+          1
+        ]
+      ]
+    },
+    "bridal": {
+      "name": "Bridal",
+      "aka": [
+        "bridal",
+        "wedding",
+        "bride",
+        "bridesmaid",
+        "wedding guest",
+        "engagement"
+      ],
+      "level": 4,
+      "minutes": 37,
+      "signature": [
+        "base",
+        "conceal",
+        "lashes"
+      ],
+      "about": "Soft glam built to last 12 hours, survive happy tears and look right in flash photos.",
+      "image": "bridal makeup: flawless but natural-looking satin skin, soft {bronzer} warmth, a romantic {blush} blush, a soft luminous highlight, soft {neutrals} eyeshadow with a touch of shimmer, a thin brown liner, fluttery natural false lashes, soft defined brows and a long-wearing {nude} lip",
+      "steps": [
+        [
+          "prep",
+          "Hydrating moisturizer and a long-wear primer",
+          "Thin layers, and let them set.",
+          3
+        ],
+        [
+          "base",
+          "Long-wear satin foundation (no high-SPF foundation: it can flash white in photos)",
+          "Thin layers with a damp sponge.",
+          5
+        ],
+        [
+          "conceal",
+          "Long-wear concealer",
+          "Under the eyes and on redness.",
+          3
+        ],
+        [
+          "set",
+          "Finely milled translucent powder",
+          "Press lightly. Skip powders that flash white in photos.",
+          2
+        ],
+        [
+          "bronze",
+          "{bronzer} bronzer",
+          "Soft warmth.",
+          2
+        ],
+        [
+          "cheeks",
+          "{blush} blush, cream then powder on top",
+          "Layering makes it last all day.",
+          2
+        ],
+        [
+          "highlight",
+          "{highlight} highlighter",
+          "Subtle: flash makes it stronger.",
+          1
+        ],
+        [
+          "brows",
+          "Brow pencil and waterproof gel",
+          "Soft and defined.",
+          3
+        ],
+        [
+          "shadow",
+          "{neutrals} eyeshadow",
+          "Matte in the crease, a soft shimmer on the lid.",
+          5
+        ],
+        [
+          "liner",
+          "Waterproof brown liner",
+          "Thin, along the top lashes.",
+          2
+        ],
+        [
+          "lashes",
+          "Waterproof mascara and natural strip or cluster lashes",
+          "For the tears.",
+          5
+        ],
+        [
+          "lips",
+          "{nude} long-wear liner and lipstick",
+          "Line and fill the whole lip with liner so the colour lasts. Give the bride or yourself the lipstick to touch up.",
+          3
+        ],
+        [
+          "finish",
+          "Long-wear setting spray",
+          "Mist, let dry.",
+          1
+        ]
+      ]
+    },
+    "full-glam": {
+      "name": "Full glam",
+      "aka": [
+        "full glam",
+        "full face",
+        "glam",
+        "party",
+        "event",
+        "night",
+        "instagram",
+        "baddie",
+        "full beat"
+      ],
+      "level": 5,
+      "minutes": 42,
+      "signature": [
+        "base",
+        "shadow",
+        "liner",
+        "lashes",
+        "lips"
+      ],
+      "about": "Everything, done properly: sculpted, lashes, a statement eye and a perfect lip.",
+      "image": "full glam makeup: full-coverage, even, perfected skin with a soft matte-satin finish and real skin texture still showing, sculpted {bronzer} contour, {blush} blush, a bright {highlight} highlight on the cheekbones, a blended {neutrals} smoky eyeshadow with a shimmery lid, a sharp black winged liner, full dramatic false lashes, groomed, defined brows and a lined {nude} lip with gloss in the centre",
+      "steps": [
+        [
+          "prep",
+          "Moisturizer and primer",
+          "Thin layers, let them set.",
+          2
+        ],
+        [
+          "shadow",
+          "{neutrals} eyeshadow, matte and shimmer",
+          "Eyes first: transition in the crease, a deeper shade in the outer corner, shimmer on the lid with a damp brush or a finger.",
+          8
+        ],
+        [
+          "liner",
+          "Black liquid liner",
+          "Winged, sharp.",
+          4
+        ],
+        [
+          "lashes",
+          "Mascara and full strip lashes",
+          "Curl, mascara, then lashes: cut to fit, glue tacky, press on.",
+          4
+        ],
+        [
+          "base",
+          "Full-coverage foundation",
+          "Thin layers, built where you need it.",
+          5
+        ],
+        [
+          "conceal",
+          "Concealer",
+          "Under the eyes and on spots, blended.",
+          3
+        ],
+        [
+          "set",
+          "Translucent powder",
+          "Under the eyes and T-zone; let it sit a few minutes, then dust off.",
+          3
+        ],
+        [
+          "bronze",
+          "{bronzer} contour",
+          "Under the cheekbones, the temples and the jawline. Blend every edge.",
+          3
+        ],
+        [
+          "cheeks",
+          "{blush} blush",
+          "Tops of the cheeks.",
+          1
+        ],
+        [
+          "highlight",
+          "{highlight} highlighter",
+          "Cheekbones, the bridge of the nose and the cupid's bow.",
+          1
+        ],
+        [
+          "brows",
+          "Brow pomade or pencil and gel",
+          "Sculpted, clean edges.",
+          4
+        ],
+        [
+          "lips",
+          "{nude} lip liner, lipstick and gloss",
+          "Line on your lip line (just over it at the centre, if you like a fuller lip), fill in, gloss in the middle.",
+          3
+        ],
+        [
+          "finish",
+          "Setting spray",
+          "Mist.",
+          1
+        ]
+      ]
+    }
+  },
+  "shades": {
+    "blush": {
+      "cool": {
+        "fair": "soft baby pink",
+        "light": "cool pink",
+        "medium": "rose",
+        "tan": "berry rose",
+        "deep": "berry"
+      },
+      "warm": {
+        "fair": "soft peach",
+        "light": "peach",
+        "medium": "apricot coral",
+        "tan": "terracotta",
+        "deep": "warm brick"
+      },
+      "neutral": {
+        "fair": "pink peach",
+        "light": "dusty rose",
+        "medium": "rosy peach",
+        "tan": "warm rose",
+        "deep": "deep rose"
+      },
+      "olive": {
+        "fair": "muted peach",
+        "light": "warm rose",
+        "medium": "terracotta rose",
+        "tan": "brick rose",
+        "deep": "deep brick"
+      }
+    },
+    "nude": {
+      "cool": {
+        "fair": "soft pink nude",
+        "light": "rosy pink nude",
+        "medium": "mauve nude",
+        "tan": "deep mauve",
+        "deep": "deep berry nude"
+      },
+      "warm": {
+        "fair": "peachy beige nude",
+        "light": "warm beige nude",
+        "medium": "caramel nude",
+        "tan": "toffee nude",
+        "deep": "chocolate nude"
+      },
+      "neutral": {
+        "fair": "pink beige nude",
+        "light": "rose beige nude",
+        "medium": "rosy brown nude",
+        "tan": "warm rosewood",
+        "deep": "mocha nude"
+      },
+      "olive": {
+        "fair": "muted rose nude",
+        "light": "rose brown nude",
+        "medium": "muted brown rose",
+        "tan": "cinnamon nude",
+        "deep": "deep cocoa nude"
+      }
+    },
+    "red": {
+      "cool": {
+        "fair": "blue-red cherry",
+        "light": "blue-red cherry",
+        "medium": "true blue-red",
+        "tan": "raspberry red",
+        "deep": "deep wine red"
+      },
+      "warm": {
+        "fair": "coral red",
+        "light": "orange red",
+        "medium": "tomato red",
+        "tan": "brick red",
+        "deep": "deep brick red"
+      },
+      "neutral": {
+        "fair": "true red",
+        "light": "true red",
+        "medium": "true red",
+        "tan": "classic red",
+        "deep": "bright true red"
+      },
+      "olive": {
+        "fair": "true red",
+        "light": "brick red",
+        "medium": "brick red",
+        "tan": "rust red",
+        "deep": "deep burgundy red"
+      }
+    },
+    "bronzer": {
+      "cool": {
+        "fair": "light neutral taupe",
+        "light": "soft neutral tan",
+        "medium": "neutral tan",
+        "tan": "deep neutral tan",
+        "deep": "deep neutral brown"
+      },
+      "warm": {
+        "fair": "light golden tan",
+        "light": "golden tan",
+        "medium": "warm tan",
+        "tan": "deep golden tan",
+        "deep": "rich warm brown with a red undertone"
+      },
+      "neutral": {
+        "fair": "light soft tan",
+        "light": "soft tan",
+        "medium": "medium tan",
+        "tan": "deep tan",
+        "deep": "deep warm brown"
+      },
+      "olive": {
+        "fair": "light olive tan",
+        "light": "soft olive tan",
+        "medium": "warm olive tan",
+        "tan": "deep olive bronze",
+        "deep": "deep bronze brown"
+      }
+    },
+    "highlight": {
+      "cool": {
+        "fair": "pearl",
+        "light": "pearl champagne",
+        "medium": "champagne",
+        "tan": "rose gold",
+        "deep": "bronze"
+      },
+      "warm": {
+        "fair": "champagne",
+        "light": "champagne gold",
+        "medium": "gold",
+        "tan": "deep gold",
+        "deep": "copper bronze"
+      },
+      "neutral": {
+        "fair": "champagne",
+        "light": "champagne",
+        "medium": "soft gold",
+        "tan": "gold",
+        "deep": "bronze gold"
+      },
+      "olive": {
+        "fair": "champagne",
+        "light": "soft gold",
+        "medium": "gold",
+        "tan": "bronze",
+        "deep": "copper"
+      }
+    },
+    "neutrals": {
+      "cool": {
+        "fair": "taupe",
+        "light": "taupe and soft mauve",
+        "medium": "mauve brown",
+        "tan": "plum brown",
+        "deep": "deep plum and espresso"
+      },
+      "warm": {
+        "fair": "soft peach brown",
+        "light": "warm brown",
+        "medium": "bronze and copper",
+        "tan": "copper and deep bronze",
+        "deep": "rich copper and chocolate"
+      },
+      "neutral": {
+        "fair": "soft brown",
+        "light": "soft brown and rose gold",
+        "medium": "rose gold and brown",
+        "tan": "chocolate and bronze",
+        "deep": "espresso and gold"
+      },
+      "olive": {
+        "fair": "soft khaki brown",
+        "light": "khaki and bronze",
+        "medium": "bronze and plum",
+        "tan": "olive bronze and plum",
+        "deep": "deep plum and gold"
+      }
+    }
+  },
+  "eyes": {
+    "hooded": "Hooded eyes: blend the crease shade a little above your natural crease, where you can see it with your eyes open and looking straight ahead. Keep shimmer on the centre of the lid. Keep liner thin at the inner half and angle the wing up toward the tail of the brow. Waterproof liner and mascara stop it printing onto the lid.",
+    "monolid": "Monolids: build a gradient, deepest at the lash line and fading up, so it shows with your eyes open: check in the mirror with your eyes open as you go. Make the liner a little thicker than you think: some of it hides when your eyes are open. Tightline the upper waterline, curl your lashes, and use a waterproof mascara so they stay up.",
+    "downturned": "Downturned eyes: lift the outer corner. Angle the shadow and the liner up and out, and keep the lower outer lash line light (no dark liner dragging down).",
+    "upturned": "Upturned eyes: balance them with a little soft shadow along the outer lower lash line.",
+    "round": "Round eyes: lengthen them. Deeper shade on the outer corner, liner extended out rather than up.",
+    "almond": "Almond eyes: most looks work as written.",
+    "deep-set": "Deep-set eyes: bring them forward with a lighter shimmer on the lid and a soft shade, not a dark one, in the crease. Keep the liner thin.",
+    "close-set": "Close-set eyes: keep the inner corners light and bright, and put the deeper shade and the liner weight on the outer half.",
+    "wide-set": "Wide-set eyes: bring a little of the deeper shade toward the inner corner, and run the liner the full length of the lashes."
+  },
+  "skin": {
+    "dry": "Dry skin: a rich moisturizer and a hydrating primer, a satin or dewy foundation, cream blush and bronzer, and powder only where you crease.",
+    "oily": "Oily skin: an oil-control primer on the T-zone, a long-wear satin or matte foundation, powder on the T-zone, waterproof liner and mascara so nothing smudges, and blotting papers for later.",
+    "combination": "Combination skin: hydrate the cheeks, mattify the T-zone: primer and powder only where you get shiny.",
+    "mature": "Mature skin: thin layers, a satin or skin-like finish, cream products, powder only where needed and pressed in with a damp sponge, blush a little higher, and fine shimmer rather than chunky glitter.",
+    "acne-prone": "Acne-prone skin: non-comedogenic products, conceal spots with a small brush rather than a thick layer everywhere, don't over-powder, and wash your brushes and sponge every week.",
+    "sensitive": "Sensitive skin: fragrance-free products, and patch-test anything new on your jaw for a day first.",
+    "normal": ""
+  }
+}

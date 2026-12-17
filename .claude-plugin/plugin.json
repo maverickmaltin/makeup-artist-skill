@@ -1,0 +1,10 @@
+{
+  "name": "makeup-artist",
+  "description": "Five free Claude skills that turn Claude into your makeup artist: try any look on your own face from natural to full glam, copy any celebrity look onto you, the step-by-step tutorial for your eyes and skin, the cheapest real dupe for every product, and the honest mirror that tells you which part of your makeup is making you look older and what to swap it for. Your selfie stays in your chat and nothing gets spent until you say yes.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/makeup-artist-skill",
+  "repository": "https://github.com/maverickmaltin/makeup-artist-skill",
+  "license": "MIT",
+  "keywords": ["makeup artist", "makeup", "virtual try-on", "celebrity makeup", "makeup tutorial", "dupes", "drugstore dupes", "beauty", "skincare", "honest mirror"]
+}
