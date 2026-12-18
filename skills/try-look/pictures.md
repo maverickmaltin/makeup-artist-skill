@@ -47,15 +47,16 @@ Use this when the Higgsfield connector is connected (its tools include `generate
    tutorial stages), pass the last picture's job id as the reference. When a job finishes
    (`jobs_wait`), download the image into the folder they're working in, with the file name the
    skill gives: `curl -fsSL "<image url>" -o look.jpg`.
-5. **Look at every picture before you show it.** Check four things:
+5. **Look at every picture before you show it.** Check five things:
    - The same person: the same eyes, nose, lips and face shape.
    - Real skin texture.
    - The same hair, clothes and background.
+   - Nothing added that isn't in the selfie: no new freckles, moles, lines, glasses or jewellery.
    - Makeup that matches the look.
 
-   If it changed the face, smoothed the skin, slimmed the face, or got the makeup wrong, say so
-   plainly. Ask before spending credits on one more try, with "keep the face exactly the same" put
-   first in the prompt. Never pass off a picture that changed the face.
+   If it changed the face, smoothed the skin, slimmed the face, added something, or got the makeup
+   wrong, say so plainly. Ask before spending credits on one more try, with "keep the face exactly
+   the same" put first in the prompt. Never pass off a picture that changed the face.
 6. **Show it side by side.** Run
    `python3 "<try-look folder>/look.py" page selfie.jpg look.jpg --labels "You,Soft glam"`, which
    writes `looks.html` next to the pictures. Open it with `open looks.html` on a Mac, or

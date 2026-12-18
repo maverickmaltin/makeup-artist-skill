@@ -93,13 +93,15 @@ EYE_PICTURE = {
                "it shows with their eyes open.",
     "downturned": "Lift the outer corners of the eyes: angle the eyeshadow and any liner up and out.",
 }
+# The keep list names no feature the person may not have ("freckles", "a tattoo"): image models tend to
+# add what a prompt names. In December 2026 a keep list that named tattoos put one on a bare arm.
 KEEP = ("Keep everything else exactly the same: the same person, face shape and features, eye shape "
-        "and eye colour, nose, lip shape, skin tone, real skin texture, pores, freckles, moles, lines "
-        "and wrinkles, hair, glasses if they wear them, clothes, jewellery, pose, expression, "
-        "background, lighting, camera angle and image quality. Only add the makeup: don't slim, "
-        "reshape, smooth, retouch or de-age the face, and any foundation matches their real skin "
-        "tone exactly. It should look like a real, unfiltered photo of the same person wearing "
-        "makeup done well by a professional makeup artist.")
+        "and eye colour, nose, lip shape, skin tone, real skin texture and pores, any marks and lines "
+        "their skin already has (and no new ones), hair, clothes, any glasses or jewellery they already "
+        "have on, pose, expression, background, lighting, camera angle and image quality. "
+        "Only add the makeup: don't slim, reshape, smooth, retouch or de-age the face, and any "
+        "foundation matches their real skin tone exactly. It should look like a real, unfiltered "
+        "photo of the same person wearing makeup done well by a professional makeup artist.")
 NOT_MAKEUP = ["look like", "her face", "his face", "their face", "lighter skin", "whiter skin",
               "skin whitening", "lighten the skin", "lighten their skin", "eye colour", "eye color",
               "coloured contacts", "colored contacts", "slimmer", "thinner face", "younger", "botox",

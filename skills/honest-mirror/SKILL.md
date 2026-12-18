@@ -89,8 +89,9 @@ that way, with the `AFTER PROMPT` exactly as printed. Without Higgsfield, offer 
 they paste it into ChatGPT or Gemini with the same selfie, for free. It changes only the makeup in the list and is told not to smooth or de-age
 anything, so the difference is honest. Save it as `mirror-after.jpg`.
 
-Check it hard. If it smoothed the skin, removed lines or changed the face, that's cheating: say
-so, don't show it as the result, and offer one more try. Then make the page:
+Check it hard. If it smoothed the skin, removed lines or changed the face, that's cheating. If it
+added something that isn't in the selfie (a mole, freckles, lines, jewellery), it's wrong the other
+way. Either way, say so, don't show it as the result, and offer one more try. Then make the page:
 `python3 "${CLAUDE_SKILL_DIR}/../try-look/look.py" page selfie.jpg mirror-after.jpg --labels "Now,With the swaps"`.
 
 ## 5. What to hand back

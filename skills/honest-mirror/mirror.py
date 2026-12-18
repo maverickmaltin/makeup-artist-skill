@@ -31,10 +31,11 @@ DEPTH_WORDS = {"fair": ["fair", "pale", "porcelain", "very fair", "very light"],
                "deep": ["deep", "dark", "rich", "very dark", "very deep"]}
 TONE_WORDS = {"cool": ["cool", "pink", "rosy"], "warm": ["warm", "yellow", "golden", "peach"],
               "neutral": ["neutral", "not sure", "unsure"], "olive": ["olive", "green"]}
+# Names no feature the person may not have: image models tend to add what a prompt names (try-look/look.py).
 KEEP = ("Keep everything else exactly the same: the same person and face, face shape and features, skin tone, "
-        "real skin texture, pores, freckles, moles, lines and wrinkles, the rest of their makeup, hair, "
-        "glasses if they wear them, clothes, jewellery, pose, expression, background, lighting, camera angle "
-        "and image quality. Don't smooth, retouch, slim or de-age the face: only the makeup in the list "
+        "real skin texture and pores, any marks and lines their skin already has (and no new ones), the rest "
+        "of their makeup, hair, clothes, any glasses or jewellery they already have on, pose, expression, "
+        "background, lighting, camera angle and image quality. Don't smooth, retouch, slim or de-age the face: only the makeup in the list "
         "changes. It should look like a real, unfiltered photo of the same person with those parts of their "
         "makeup redone.")
 EXAMPLE = {
